@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-27T18:38:31.110Z",
+  "syncedAt": "2026-11-28T17:17:58.221Z",
   "films": [
     {
       "tmdbId": 1117319,
@@ -190,7 +190,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/403431-brigsby-bear/watch?locale=BR",
       "filmFetchedAt": "2026-11-14T15:27:40.162Z",
-      "offersFetchedAt": "2026-11-21T16:32:57.876Z",
+      "offersFetchedAt": "2026-11-28T17:17:58.221Z",
       "owners": {
         "sarateves": 3
       },
@@ -17512,7 +17512,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/27850-halloweentown/watch?locale=BR",
       "filmFetchedAt": "2026-10-31T14:57:14.210Z",
-      "offersFetchedAt": "2026-11-21T16:32:57.876Z",
+      "offersFetchedAt": "2026-11-28T17:17:58.221Z",
       "owners": {
         "v_inicius": 7
       },
