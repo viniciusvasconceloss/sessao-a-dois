@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T23:50:29.029Z",
+  "syncedAt": "2026-12-11T02:15:26.399Z",
   "films": [
     {
       "tmdbId": 1422041,
@@ -551,7 +551,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-10-28T15:40:43.293Z",
-      "offersFetchedAt": "2026-12-03T10:54:49.693Z",
+      "offersFetchedAt": "2026-12-11T02:15:26.399Z",
       "owners": {
         "sarateves": 14
       },
@@ -582,7 +582,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-10-28T15:40:43.293Z",
-      "offersFetchedAt": "2026-12-03T10:54:49.693Z",
+      "offersFetchedAt": "2026-12-11T02:15:26.399Z",
       "owners": {
         "sarateves": 15
       },
@@ -667,7 +667,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/318846-the-big-short/watch?locale=BR",
       "filmFetchedAt": "2026-10-28T15:40:43.293Z",
-      "offersFetchedAt": "2026-12-03T10:54:49.693Z",
+      "offersFetchedAt": "2026-12-11T02:15:26.399Z",
       "owners": {
         "sarateves": 16
       },
@@ -796,7 +796,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/128-mononoke-ji/watch?locale=BR",
       "filmFetchedAt": "2026-10-19T16:06:32.453Z",
-      "offersFetchedAt": "2026-12-03T10:54:49.693Z",
+      "offersFetchedAt": "2026-12-11T02:15:26.399Z",
       "owners": {
         "sarateves": 19
       },
@@ -834,7 +834,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/47244-la-captive/watch?locale=BR",
       "filmFetchedAt": "2026-10-19T16:06:32.453Z",
-      "offersFetchedAt": "2026-12-03T10:54:49.693Z",
+      "offersFetchedAt": "2026-12-11T02:15:26.399Z",
       "owners": {
         "sarateves": 20
       },
@@ -17454,7 +17454,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/913290-barbarian/watch?locale=BR",
       "filmFetchedAt": "2026-11-18T17:43:51.700Z",
-      "offersFetchedAt": "2026-12-03T10:54:49.693Z",
+      "offersFetchedAt": "2026-12-11T02:15:26.399Z",
       "owners": {
         "v_inicius": 11
       },
@@ -17521,7 +17521,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/1078605-weapons/watch?locale=BR",
       "filmFetchedAt": "2026-11-18T17:43:51.700Z",
-      "offersFetchedAt": "2026-12-03T10:54:49.693Z",
+      "offersFetchedAt": "2026-12-11T02:15:26.399Z",
       "owners": {
         "v_inicius": 12
       },
