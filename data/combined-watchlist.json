@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T14:50:18.708Z",
+  "syncedAt": "2026-12-20T15:00:04.502Z",
   "films": [
     {
       "tmdbId": 59436,
@@ -991,7 +991,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/403431-brigsby-bear/watch?locale=BR",
       "filmFetchedAt": "2026-11-14T15:27:40.162Z",
-      "offersFetchedAt": "2026-12-13T00:48:43.818Z",
+      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
       "owners": {
         "sarateves": 20
       },
@@ -1525,7 +1525,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/886755-el-suplente/watch?locale=BR",
       "filmFetchedAt": "2026-10-16T13:41:34.387Z",
-      "offersFetchedAt": "2026-12-13T00:48:43.818Z",
+      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
       "owners": {
         "sarateves": 32
       },
@@ -1562,7 +1562,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/49984-silvia-prieto/watch?locale=BR",
       "filmFetchedAt": "2026-10-16T13:41:34.387Z",
-      "offersFetchedAt": "2026-12-13T00:48:43.818Z",
+      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
       "owners": {
         "sarateves": 33
       },
@@ -15072,7 +15072,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-12-13T00:48:43.818Z",
-      "offersFetchedAt": "2026-12-13T00:48:43.818Z",
+      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
       "owners": {
         "v_inicius": 2
       },
@@ -15257,7 +15257,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/228148-serra-pelada/watch?locale=BR",
       "filmFetchedAt": "2026-12-05T17:41:02.102Z",
-      "offersFetchedAt": "2026-12-13T00:48:43.818Z",
+      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
       "owners": {
         "v_inicius": 6
       },
@@ -15603,7 +15603,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/27850-halloweentown/watch?locale=BR",
       "filmFetchedAt": "2026-10-31T14:57:14.210Z",
-      "offersFetchedAt": "2026-12-13T00:48:43.818Z",
+      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
       "owners": {
         "v_inicius": 17
       },
