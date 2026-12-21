@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20T15:00:04.502Z",
+  "syncedAt": "2026-12-21T18:32:08.365Z",
   "films": [
     {
       "tmdbId": 59436,
@@ -928,7 +928,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-11-22T16:49:54.654Z",
-      "offersFetchedAt": "2026-12-14T00:25:19.037Z",
+      "offersFetchedAt": "2026-12-21T18:32:08.365Z",
       "owners": {
         "sarateves": 19,
         "v_inicius": 10
@@ -15564,7 +15564,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/792293-dumb-money/watch?locale=BR",
       "filmFetchedAt": "2026-11-01T15:40:45.574Z",
-      "offersFetchedAt": "2026-12-14T00:25:19.037Z",
+      "offersFetchedAt": "2026-12-21T18:32:08.365Z",
       "owners": {
         "v_inicius": 16
       },
