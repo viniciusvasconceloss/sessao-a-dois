@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T16:13:39.699Z",
+  "syncedAt": "2026-12-24T16:03:12.539Z",
   "films": [
     {
       "tmdbId": 1368314,
@@ -125,7 +125,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 2
       },
@@ -164,7 +164,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/429200-good-time/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 3
       },
@@ -220,7 +220,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/1538-collateral/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 4
       },
@@ -282,7 +282,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/2034-training-day/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 5
       },
@@ -344,7 +344,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/313922-green-room/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 6
       },
@@ -400,7 +400,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/445571-game-night/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 7
       },
@@ -462,7 +462,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/7191-cloverfield/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 8
       },
@@ -848,7 +848,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-12-09T23:50:29.029Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 17
       },
@@ -1168,7 +1168,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/1503762-sense-and-sensibility/watch?locale=BR",
       "filmFetchedAt": "2026-11-10T16:43:25.731Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 23
       },
@@ -1425,7 +1425,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/8983-felidae/watch?locale=BR",
       "filmFetchedAt": "2026-10-26T15:43:35.274Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 29
       },
@@ -1466,7 +1466,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/445-cache/watch?locale=BR",
       "filmFetchedAt": "2026-10-26T15:43:35.274Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "sarateves": 30
       },
@@ -15193,7 +15193,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/691422-when-you-finish-saving-the-world/watch?locale=BR",
       "filmFetchedAt": "2026-12-09T23:50:29.029Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "v_inicius": 3
       },
@@ -15226,7 +15226,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-12-09T23:50:29.029Z",
-      "offersFetchedAt": "2026-12-17T15:33:20.476Z",
+      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
       "owners": {
         "v_inicius": 4
       },
