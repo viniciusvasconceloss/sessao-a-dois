@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-26T15:28:13.121Z",
+  "syncedAt": "2026-12-27T15:49:44.377Z",
   "films": [
     {
       "tmdbId": 1368314,
@@ -1021,37 +1021,37 @@
         {
           "providerId": 167,
           "provider": "Claro video",
-          "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png",
+          "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/403431-brigsby-bear/watch?locale=BR",
       "filmFetchedAt": "2026-11-14T15:27:40.162Z",
-      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
+      "offersFetchedAt": "2026-12-27T15:49:44.377Z",
       "owners": {
         "sarateves": 21
       },
@@ -1579,13 +1579,13 @@
         {
           "providerId": 8,
           "provider": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "type": "subscription"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/886755-el-suplente/watch?locale=BR",
       "filmFetchedAt": "2026-10-16T13:41:34.387Z",
-      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
+      "offersFetchedAt": "2026-12-27T15:49:44.377Z",
       "owners": {
         "sarateves": 33
       },
@@ -1616,13 +1616,13 @@
         {
           "providerId": 11,
           "provider": "MUBI",
-          "logo": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png",
+          "logo": "/qghA6M8Gz8laDKFWiHiISXNM5GH.png",
           "type": "subscription"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/49984-silvia-prieto/watch?locale=BR",
       "filmFetchedAt": "2026-10-16T13:41:34.387Z",
-      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
+      "offersFetchedAt": "2026-12-27T15:49:44.377Z",
       "owners": {
         "sarateves": 34
       },
@@ -7016,93 +7016,6 @@
       }
     },
     {
-      "tmdbId": 5255,
-      "slug": "the-polar-express",
-      "title": "O Expresso Polar",
-      "originalTitle": "The Polar Express",
-      "overview": "Acorde, caia na real e esteja pronto para a jornada de sua vida! É véspera de Natal e um garoto está acordado. Sem acreditar mais em Papai Noel, ele espera por algo que faça com que sua crença na figura natalina retorne. De repente ele ouve um grande barulho, de fora de sua casa. O garoto então vê à sua frente um gigantesco trem negro com destino ao Pólo Norte, cujo condutor o convida para embarcar. Após certa relutância, ele decide seguir viagem. Você está prestes a embarcar em uma verdadeira montanha-russa que o levará para cima e para baixo através de montanhas, campos gelados e pontes gigantescas, saboreando chocolate quente. Você está a bordo do Expresso Polar!",
-      "year": 2004,
-      "runtime": 100,
-      "genres": [
-        "Aventura",
-        "Animação",
-        "Família",
-        "Fantasia"
-      ],
-      "countries": [
-        "US"
-      ],
-      "language": "en",
-      "rating": 6.7,
-      "poster": "/adXE99ie9wBdpdvdrB2HDpl9aoV.jpg",
-      "backdrop": "/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-      "offers": [
-        {
-          "providerId": 8,
-          "provider": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
-          "type": "subscription"
-        },
-        {
-          "providerId": 119,
-          "provider": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
-          "type": "subscription"
-        },
-        {
-          "providerId": 337,
-          "provider": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
-          "type": "subscription"
-        },
-        {
-          "providerId": 484,
-          "provider": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png",
-          "type": "subscription"
-        },
-        {
-          "providerId": 1889,
-          "provider": "Universal+",
-          "logo": "/j3Q750FwRyIejO5MrNu25Kia57.png",
-          "type": "subscription"
-        },
-        {
-          "providerId": 2,
-          "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-          "type": "rent"
-        },
-        {
-          "providerId": 10,
-          "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-          "type": "rent"
-        },
-        {
-          "providerId": 2,
-          "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
-          "type": "buy"
-        },
-        {
-          "providerId": 10,
-          "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
-          "type": "buy"
-        }
-      ],
-      "justwatch": "https://www.themoviedb.org/movie/5255-the-polar-express/watch?locale=BR",
-      "filmFetchedAt": "2026-10-14T14:14:37.824Z",
-      "offersFetchedAt": "2026-12-26T15:28:13.121Z",
-      "owners": {
-        "sarateves": 152
-      },
-      "addedAt": {
-        "sarateves": "2026-10-14T17:04:55.058Z"
-      }
-    },
-    {
       "tmdbId": 960206,
       "slug": "godland",
       "title": "Terra de Deus",
@@ -7141,7 +7054,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 153
+        "sarateves": 152
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7180,7 +7093,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 154
+        "sarateves": 153
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7241,7 +7154,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 155
+        "sarateves": 154
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7312,7 +7225,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 156
+        "sarateves": 155
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7362,7 +7275,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 157
+        "sarateves": 156
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7430,7 +7343,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 158
+        "sarateves": 157
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7492,7 +7405,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 159
+        "sarateves": 158
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7559,7 +7472,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 160
+        "sarateves": 159
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7614,7 +7527,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 161
+        "sarateves": 160
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7645,7 +7558,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 162
+        "sarateves": 161
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7713,7 +7626,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 163
+        "sarateves": 162
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7775,7 +7688,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 164
+        "sarateves": 163
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7814,7 +7727,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 165
+        "sarateves": 164
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7870,7 +7783,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 166
+        "sarateves": 165
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7910,7 +7823,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 167
+        "sarateves": 166
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -7955,7 +7868,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 168,
+        "sarateves": 167,
         "v_inicius": 136
       },
       "addedAt": {
@@ -7994,7 +7907,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 169
+        "sarateves": 168
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8031,7 +7944,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 170
+        "sarateves": 169
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8099,7 +8012,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 171
+        "sarateves": 170
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8161,7 +8074,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 172
+        "sarateves": 171
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8216,7 +8129,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 173
+        "sarateves": 172
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8297,7 +8210,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 174
+        "sarateves": 173
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8353,7 +8266,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 175
+        "sarateves": 174
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8415,7 +8328,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 176,
+        "sarateves": 175,
         "v_inicius": 217
       },
       "addedAt": {
@@ -8493,7 +8406,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 177
+        "sarateves": 176
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8539,7 +8452,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 178
+        "sarateves": 177
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8596,7 +8509,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 179
+        "sarateves": 178
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8670,7 +8583,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 180
+        "sarateves": 179
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8722,7 +8635,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 181
+        "sarateves": 180
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8794,7 +8707,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 182
+        "sarateves": 181
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8862,7 +8775,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 183,
+        "sarateves": 182,
         "v_inicius": 13
       },
       "addedAt": {
@@ -8926,7 +8839,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 184
+        "sarateves": 183
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -8976,7 +8889,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 185,
+        "sarateves": 184,
         "v_inicius": 96
       },
       "addedAt": {
@@ -9014,7 +8927,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 186
+        "sarateves": 185
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9053,7 +8966,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 187
+        "sarateves": 186
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9092,7 +9005,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 188
+        "sarateves": 187
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9166,7 +9079,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 189
+        "sarateves": 188
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9195,7 +9108,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 190
+        "sarateves": 189
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9269,7 +9182,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 191
+        "sarateves": 190
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9306,7 +9219,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 192
+        "sarateves": 191
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9368,7 +9281,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 193
+        "sarateves": 192
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9429,7 +9342,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 194
+        "sarateves": 193
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9460,7 +9373,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 195
+        "sarateves": 194
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9504,7 +9417,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 196
+        "sarateves": 195
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9561,7 +9474,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 197,
+        "sarateves": 196,
         "v_inicius": 169
       },
       "addedAt": {
@@ -9601,7 +9514,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 198
+        "sarateves": 197
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9693,7 +9606,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 199,
+        "sarateves": 198,
         "v_inicius": 125
       },
       "addedAt": {
@@ -9737,7 +9650,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 200
+        "sarateves": 199
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9776,7 +9689,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 201
+        "sarateves": 200
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9807,7 +9720,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 202
+        "sarateves": 201
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9875,7 +9788,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 203
+        "sarateves": 202
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -9950,7 +9863,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 204,
+        "sarateves": 203,
         "v_inicius": 130
       },
       "addedAt": {
@@ -9982,7 +9895,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 205
+        "sarateves": 204
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10044,7 +9957,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 206
+        "sarateves": 205
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10082,7 +9995,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 207
+        "sarateves": 206
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10121,7 +10034,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 208
+        "sarateves": 207
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10159,7 +10072,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 209
+        "sarateves": 208
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10201,7 +10114,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 210
+        "sarateves": 209
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10275,7 +10188,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 211
+        "sarateves": 210
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10330,7 +10243,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 212
+        "sarateves": 211
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10370,7 +10283,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 213
+        "sarateves": 212
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10438,7 +10351,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 214,
+        "sarateves": 213,
         "v_inicius": 67
       },
       "addedAt": {
@@ -10483,7 +10396,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 215
+        "sarateves": 214
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10521,7 +10434,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 216
+        "sarateves": 215
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10552,7 +10465,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 217
+        "sarateves": 216
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10608,7 +10521,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 218
+        "sarateves": 217
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10729,7 +10642,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 219
+        "sarateves": 218
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10774,7 +10687,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 220
+        "sarateves": 219
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10831,7 +10744,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 221
+        "sarateves": 220
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10906,7 +10819,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 222
+        "sarateves": 221
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -10975,7 +10888,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 223,
+        "sarateves": 222,
         "v_inicius": 121
       },
       "addedAt": {
@@ -11014,7 +10927,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 224
+        "sarateves": 223
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11045,7 +10958,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 225,
+        "sarateves": 224,
         "v_inicius": 39
       },
       "addedAt": {
@@ -11090,7 +11003,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 226
+        "sarateves": 225
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11129,7 +11042,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 227
+        "sarateves": 226
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11161,7 +11074,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 228
+        "sarateves": 227
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11198,7 +11111,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 229
+        "sarateves": 228
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11237,7 +11150,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 230
+        "sarateves": 229
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11297,7 +11210,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 231
+        "sarateves": 230
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11360,7 +11273,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 232
+        "sarateves": 231
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11397,7 +11310,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 233
+        "sarateves": 232
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11427,7 +11340,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 234,
+        "sarateves": 233,
         "v_inicius": 133
       },
       "addedAt": {
@@ -11485,7 +11398,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 235
+        "sarateves": 234
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11570,7 +11483,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 236
+        "sarateves": 235
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11601,7 +11514,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 237
+        "sarateves": 236
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11639,7 +11552,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 238
+        "sarateves": 237
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11676,7 +11589,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 239
+        "sarateves": 238
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11706,7 +11619,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 240
+        "sarateves": 239
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11756,7 +11669,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 241
+        "sarateves": 240
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11785,7 +11698,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 242
+        "sarateves": 241
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11860,7 +11773,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 243
+        "sarateves": 242
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11891,7 +11804,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 244
+        "sarateves": 243
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11921,7 +11834,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 245
+        "sarateves": 244
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11950,7 +11863,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 246
+        "sarateves": 245
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -11993,7 +11906,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 247
+        "sarateves": 246
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12025,7 +11938,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 248
+        "sarateves": 247
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12055,7 +11968,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 249
+        "sarateves": 248
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12086,7 +11999,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 250
+        "sarateves": 249
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12136,7 +12049,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 251
+        "sarateves": 250
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12205,7 +12118,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 252
+        "sarateves": 251
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12270,7 +12183,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 253
+        "sarateves": 252
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12300,7 +12213,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 254
+        "sarateves": 253
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12369,7 +12282,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 255
+        "sarateves": 254
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12399,7 +12312,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 256
+        "sarateves": 255
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12436,7 +12349,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 257
+        "sarateves": 256
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12486,7 +12399,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 258
+        "sarateves": 257
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12517,7 +12430,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 259
+        "sarateves": 258
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12548,7 +12461,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 260
+        "sarateves": 259
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12584,7 +12497,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 261
+        "sarateves": 260
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12620,7 +12533,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 262
+        "sarateves": 261
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12650,7 +12563,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 263,
+        "sarateves": 262,
         "v_inicius": 8
       },
       "addedAt": {
@@ -12688,7 +12601,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 264
+        "sarateves": 263
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12718,7 +12631,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 265
+        "sarateves": 264
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12814,7 +12727,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 266
+        "sarateves": 265
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12852,7 +12765,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 267
+        "sarateves": 266
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12881,7 +12794,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 268
+        "sarateves": 267
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12918,7 +12831,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 269
+        "sarateves": 268
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12947,7 +12860,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 270
+        "sarateves": 269
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -12978,7 +12891,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 271,
+        "sarateves": 270,
         "v_inicius": 223
       },
       "addedAt": {
@@ -13040,7 +12953,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 272
+        "sarateves": 271
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13108,7 +13021,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 273,
+        "sarateves": 272,
         "v_inicius": 90
       },
       "addedAt": {
@@ -13172,7 +13085,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 274
+        "sarateves": 273
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13201,7 +13114,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 275
+        "sarateves": 274
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13240,7 +13153,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 276
+        "sarateves": 275
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13282,7 +13195,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 277,
+        "sarateves": 276,
         "v_inicius": 177
       },
       "addedAt": {
@@ -13322,7 +13235,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 278
+        "sarateves": 277
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13390,7 +13303,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 279
+        "sarateves": 278
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13451,7 +13364,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 280,
+        "sarateves": 279,
         "v_inicius": 241
       },
       "addedAt": {
@@ -13501,7 +13414,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 281
+        "sarateves": 280
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13559,7 +13472,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 282
+        "sarateves": 281
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13604,7 +13517,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 283,
+        "sarateves": 282,
         "v_inicius": 277
       },
       "addedAt": {
@@ -13646,7 +13559,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 284
+        "sarateves": 283
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13707,7 +13620,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 285,
+        "sarateves": 284,
         "v_inicius": 114
       },
       "addedAt": {
@@ -13745,7 +13658,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 286
+        "sarateves": 285
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13777,7 +13690,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 287
+        "sarateves": 286
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13808,7 +13721,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 288,
+        "sarateves": 287,
         "v_inicius": 225
       },
       "addedAt": {
@@ -13850,7 +13763,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 289
+        "sarateves": 288
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13881,7 +13794,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 290
+        "sarateves": 289
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13939,7 +13852,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 291
+        "sarateves": 290
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -13995,7 +13908,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 292
+        "sarateves": 291
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14055,7 +13968,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 293
+        "sarateves": 292
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14086,7 +13999,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 294
+        "sarateves": 293
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14122,7 +14035,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 295
+        "sarateves": 294
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14153,7 +14066,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 296
+        "sarateves": 295
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14185,7 +14098,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 297
+        "sarateves": 296
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14221,7 +14134,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 298
+        "sarateves": 297
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14289,7 +14202,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 299
+        "sarateves": 298
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14335,7 +14248,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 300
+        "sarateves": 299
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14390,7 +14303,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 301
+        "sarateves": 300
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14439,7 +14352,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 302
+        "sarateves": 301
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14469,7 +14382,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 303,
+        "sarateves": 302,
         "v_inicius": 261
       },
       "addedAt": {
@@ -14539,7 +14452,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 304
+        "sarateves": 303
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14624,7 +14537,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 305,
+        "sarateves": 304,
         "v_inicius": 215
       },
       "addedAt": {
@@ -14664,7 +14577,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 306
+        "sarateves": 305
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14694,7 +14607,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 307
+        "sarateves": 306
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14742,7 +14655,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 308
+        "sarateves": 307
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14772,7 +14685,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 309
+        "sarateves": 308
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14840,7 +14753,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 310
+        "sarateves": 309
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14902,7 +14815,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 311
+        "sarateves": 310
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14932,7 +14845,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 312
+        "sarateves": 311
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -14993,7 +14906,7 @@
       "filmFetchedAt": "2026-10-14T14:14:37.824Z",
       "offersFetchedAt": "2026-12-26T15:28:13.121Z",
       "owners": {
-        "sarateves": 313
+        "sarateves": 312
       },
       "addedAt": {
         "sarateves": "2026-10-14T17:04:55.058Z"
@@ -15180,7 +15093,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-12-13T00:48:43.818Z",
-      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
+      "offersFetchedAt": "2026-12-27T15:49:44.377Z",
       "owners": {
         "v_inicius": 2
       },
@@ -15365,7 +15278,7 @@
       ],
       "justwatch": "https://www.themoviedb.org/movie/228148-serra-pelada/watch?locale=BR",
       "filmFetchedAt": "2026-12-05T17:41:02.102Z",
-      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
+      "offersFetchedAt": "2026-12-27T15:49:44.377Z",
       "owners": {
         "v_inicius": 6
       },
@@ -15730,13 +15643,13 @@
         {
           "providerId": 337,
           "provider": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "type": "subscription"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/27850-halloweentown/watch?locale=BR",
       "filmFetchedAt": "2026-10-31T14:57:14.210Z",
-      "offersFetchedAt": "2026-12-20T15:00:04.502Z",
+      "offersFetchedAt": "2026-12-27T15:49:44.377Z",
       "owners": {
         "v_inicius": 17
       },
