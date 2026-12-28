@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-27T15:49:44.377Z",
+  "syncedAt": "2026-12-28T19:40:43.180Z",
   "films": [
     {
       "tmdbId": 1368314,
@@ -988,7 +988,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-11-22T16:49:54.654Z",
-      "offersFetchedAt": "2026-12-21T18:32:08.365Z",
+      "offersFetchedAt": "2026-12-28T19:40:43.180Z",
       "owners": {
         "sarateves": 20,
         "v_inicius": 10
@@ -15574,43 +15574,43 @@
         {
           "providerId": 8,
           "provider": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "type": "subscription"
         },
         {
           "providerId": 167,
           "provider": "Claro video",
-          "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png",
+          "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/792293-dumb-money/watch?locale=BR",
       "filmFetchedAt": "2026-11-01T15:40:45.574Z",
-      "offersFetchedAt": "2026-12-21T18:32:08.365Z",
+      "offersFetchedAt": "2026-12-28T19:40:43.180Z",
       "owners": {
         "v_inicius": 16
       },
