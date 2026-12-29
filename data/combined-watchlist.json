@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T19:40:43.180Z",
+  "syncedAt": "2026-12-29T16:54:47.507Z",
   "films": [
     {
       "tmdbId": 1368314,
@@ -23,37 +23,43 @@
         {
           "providerId": 531,
           "provider": "Paramount Plus",
-          "logo": "/pkx3klJlwW5JdtaulvDx6hDNtch.png",
+          "logo": "/vwr41qF1boRccLUnglH9c5tO12R.png",
+          "type": "subscription"
+        },
+        {
+          "providerId": 484,
+          "provider": "Claro tv+",
+          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png",
           "type": "subscription"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/1368314-passenger/watch?locale=BR",
       "filmFetchedAt": "2026-12-22T16:26:29.185Z",
-      "offersFetchedAt": "2026-12-22T16:26:29.185Z",
+      "offersFetchedAt": "2026-12-29T16:54:47.507Z",
       "owners": {
         "sarateves": 0
       },
@@ -562,13 +568,13 @@
         {
           "providerId": 337,
           "provider": "Disney Plus",
-          "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png",
+          "logo": "/iLCmLLMD70OxdD9URgc9pHUpwV.png",
           "type": "subscription"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/10539-james-and-the-giant-peach/watch?locale=BR",
       "filmFetchedAt": "2026-12-15T05:59:16.465Z",
-      "offersFetchedAt": "2026-12-22T16:26:29.185Z",
+      "offersFetchedAt": "2026-12-29T16:54:47.507Z",
       "owners": {
         "sarateves": 11
       },
@@ -598,19 +604,19 @@
         {
           "providerId": 8,
           "provider": "Netflix",
-          "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png",
+          "logo": "/gkBLKY6aHLKHmlyUlZW21l6hW4X.png",
           "type": "subscription"
         },
         {
           "providerId": 2767,
           "provider": "Doc Canal Brasil",
-          "logo": "/cNmF6oxVlOx73H3kTgis11eQ0pW.png",
+          "logo": "/9PK5KRg7yWZHhgpyNUmt269ZoHS.png",
           "type": "subscription"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/60142-edificio-master/watch?locale=BR",
       "filmFetchedAt": "2026-12-15T05:59:16.465Z",
-      "offersFetchedAt": "2026-12-22T16:26:29.185Z",
+      "offersFetchedAt": "2026-12-29T16:54:47.507Z",
       "owners": {
         "sarateves": 12
       },
@@ -641,43 +647,43 @@
         {
           "providerId": 499,
           "provider": "Oldflix",
-          "logo": "/86Ja8MBdaS8Fkjsegy3fQsUgNMu.png",
+          "logo": "/xajYRXOdyDMZgk05O5Tnn3h0M4O.png",
           "type": "subscription"
         },
         {
           "providerId": 167,
           "provider": "Claro video",
-          "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png",
+          "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/571-the-birds/watch?locale=BR",
       "filmFetchedAt": "2026-12-15T05:59:16.465Z",
-      "offersFetchedAt": "2026-12-22T16:26:29.185Z",
+      "offersFetchedAt": "2026-12-29T16:54:47.507Z",
       "owners": {
         "sarateves": 13
       },
@@ -15307,7 +15313,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-11-30T21:53:05.902Z",
-      "offersFetchedAt": "2026-12-22T16:26:29.185Z",
+      "offersFetchedAt": "2026-12-29T16:54:47.507Z",
       "owners": {
         "v_inicius": 9
       },
@@ -20431,19 +20437,19 @@
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/24972-pink-floyd-the-making-of-the-dark-side-of-the-moon/watch?locale=BR",
       "filmFetchedAt": "2026-12-07T22:24:32.789Z",
-      "offersFetchedAt": "2026-12-22T16:26:29.185Z",
+      "offersFetchedAt": "2026-12-29T16:54:47.507Z",
       "owners": {
         "v_inicius": 144
       },
