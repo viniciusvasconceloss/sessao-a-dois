@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T16:54:47.507Z",
+  "syncedAt": "2026-12-30T19:53:07.490Z",
   "films": [
     {
       "tmdbId": 1368314,
@@ -503,7 +503,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-12-16T04:01:50.772Z",
-      "offersFetchedAt": "2026-12-23T16:13:39.699Z",
+      "offersFetchedAt": "2026-12-30T19:53:07.490Z",
       "owners": {
         "sarateves": 9
       },
@@ -535,7 +535,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-12-16T04:01:50.772Z",
-      "offersFetchedAt": "2026-12-23T16:13:39.699Z",
+      "offersFetchedAt": "2026-12-30T19:53:07.490Z",
       "owners": {
         "sarateves": 10
       },
