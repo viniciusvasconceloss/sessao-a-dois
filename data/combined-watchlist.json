@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-30T19:53:07.490Z",
+  "syncedAt": "2026-12-31T16:56:21.092Z",
   "films": [
     {
       "tmdbId": 1368314,
@@ -137,7 +137,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 2
       },
@@ -170,13 +170,13 @@
         {
           "providerId": 119,
           "provider": "Amazon Prime Video",
-          "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png",
+          "logo": "/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png",
           "type": "subscription"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/429200-good-time/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 3
       },
@@ -208,31 +208,31 @@
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/1538-collateral/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 4
       },
@@ -264,37 +264,37 @@
         {
           "providerId": 1899,
           "provider": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "type": "subscription"
         },
         {
           "providerId": 1889,
           "provider": "Universal+",
-          "logo": "/j3Q750FwRyIejO5MrNu25Kia57.png",
+          "logo": "/u295y5GvjjGwWx77rVIHXY1Fg9H.png",
           "type": "subscription"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/2034-training-day/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 5
       },
@@ -326,37 +326,37 @@
         {
           "providerId": 167,
           "provider": "Claro video",
-          "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png",
+          "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/313922-green-room/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 6
       },
@@ -388,31 +388,31 @@
         {
           "providerId": 1899,
           "provider": "HBO Max",
-          "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png",
+          "logo": "/726xnvmkuvv7jkz1byAdffROEX4.png",
           "type": "subscription"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/445571-game-night/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 7
       },
@@ -444,37 +444,37 @@
         {
           "providerId": 2302,
           "provider": "Mercado Play",
-          "logo": "/1jZnP6bS5nNOqwY7GGJuyLhWEYW.png",
+          "logo": "/qZ2joOLvpigsdDmqJArS1pt7YxU.png",
           "type": "ads"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/7191-cloverfield/watch?locale=BR",
       "filmFetchedAt": "2026-12-17T15:33:20.476Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 8
       },
@@ -854,7 +854,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-12-09T23:50:29.029Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 17
       },
@@ -1144,37 +1144,37 @@
         {
           "providerId": 484,
           "provider": "Claro tv+",
-          "logo": "/olzQMHt2SX7iNy8WDMR299hVFcL.png",
+          "logo": "/AKPuy0L5W1YZGDh1THWau3Hnwd.png",
           "type": "subscription"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/1503762-sense-and-sensibility/watch?locale=BR",
       "filmFetchedAt": "2026-11-10T16:43:25.731Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 23
       },
@@ -1413,25 +1413,25 @@
         {
           "providerId": 2555,
           "provider": "Bloodstream",
-          "logo": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "logo": "/zIPTfKHm7IETcIxd0Ckzarmuzxc.png",
           "type": "subscription"
         },
         {
           "providerId": 2555,
           "provider": "Bloodstream",
-          "logo": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "logo": "/zIPTfKHm7IETcIxd0Ckzarmuzxc.png",
           "type": "free"
         },
         {
           "providerId": 2555,
           "provider": "Bloodstream",
-          "logo": "/grSWrznc2QaymD5bM0MxMmcdrQl.png",
+          "logo": "/zIPTfKHm7IETcIxd0Ckzarmuzxc.png",
           "type": "rent"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/8983-felidae/watch?locale=BR",
       "filmFetchedAt": "2026-10-26T15:43:35.274Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 29
       },
@@ -1466,13 +1466,13 @@
         {
           "providerId": 1920,
           "provider": "Reserva Imovision",
-          "logo": "/tg1l1b1mKDEAtKN6YHvLcjd4qWa.png",
+          "logo": "/ggoOElW6dxbOusABTUB98JELA3H.png",
           "type": "subscription"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/445-cache/watch?locale=BR",
       "filmFetchedAt": "2026-10-26T15:43:35.274Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "sarateves": 30
       },
@@ -15130,37 +15130,37 @@
         {
           "providerId": 167,
           "provider": "Claro video",
-          "logo": "/zTJg0WVErBkcJv4S9FkQRUyXjnq.png",
+          "logo": "/mW3DwlMBXc5zjuHFdp2iU5eJ4Y4.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "rent"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "rent"
         },
         {
           "providerId": 2,
           "provider": "Apple TV Store",
-          "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png",
+          "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png",
           "type": "buy"
         },
         {
           "providerId": 10,
           "provider": "Amazon Video",
-          "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png",
+          "logo": "/yWBzCH5EICpJ10dOl5iyg6uEthy.png",
           "type": "buy"
         }
       ],
       "justwatch": "https://www.themoviedb.org/movie/691422-when-you-finish-saving-the-world/watch?locale=BR",
       "filmFetchedAt": "2026-12-09T23:50:29.029Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "v_inicius": 3
       },
@@ -15193,7 +15193,7 @@
       "offers": [],
       "justwatch": null,
       "filmFetchedAt": "2026-12-09T23:50:29.029Z",
-      "offersFetchedAt": "2026-12-24T16:03:12.539Z",
+      "offersFetchedAt": "2026-12-31T16:56:21.092Z",
       "owners": {
         "v_inicius": 4
       },
